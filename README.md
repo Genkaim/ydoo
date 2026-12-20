@@ -12,7 +12,7 @@
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Version" src="https://img.shields.io/badge/version-0.2.3-1f6feb">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.3-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-3DA639">
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red.svg"></a>
 </p>
 
 界面是扁平的 Codex 风格：Material 3 语义色、等宽数字，无渐变、无阴影；深色/浅色跟随系统。底栏是可自定义顺序与显隐的悬浮胶囊。数据全部留在本机，不经过第三方服务器。
@@ -80,4 +80,4 @@ cd ydoo
 
 ## 许可证
 
-本项目基于 [MIT License](LICENSE) 开源。Zepp、Amazfit 及相关商标归其所有者。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 许可：除 Anthropic, PBC 及其关联方外，其他人可按 MIT 式条款使用、修改和分发。完整条款见 [LICENSE](LICENSE)。Zepp、Amazfit 及相关商标归其所有者。
